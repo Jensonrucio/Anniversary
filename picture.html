@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>1 Year Anniversary ❤️</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Floating Hearts -->
+  <div class="heart heart1">❤️</div>
+  <div class="heart heart2">❤️</div>
+  <div class="heart heart3">❤️</div>
+  <div class="heart heart4">❤️</div>
+
+  <!-- Anniversary Section -->
+  <section class="memory-section">
+
+    <!-- Header -->
+    <div class="section-title">
+
+      <span class="badge">
+        ❤️ Celebrating 1 Beautiful Year ❤️
+      </span>
+
+      <h1>
+        Our Anniversary Memories
+      </h1>
+
+      <p>
+        Every photo and every video holds a piece of our story,
+        filled with love, laughter, and unforgettable memories.
+      </p>
+
+    </div>
+
+    <!-- Collage -->
+    <div class="memory-collage">
+
+      <!-- Large Image -->
+      <div class="memory-card large">
+        <img src="pic1.jpg" alt="Memory 1">
+
+        <div class="overlay">
+          <h3>Our Favorite Moment ❤️</h3>
+        </div>
+      </div>
+
+      <!-- Video -->
+      <div class="memory-card video-card">
+        <video controls autoplay muted loop>
+          <source src="vid1.mp4" type="video/mp4">
+        </video>
+
+        
+<script>
+  const video = document.getElementById("annivVideo");
+
+  // Try autoplay with audio
+  async function startVideo() {
+    try {
+      video.muted = false;
+      await video.play();
+    } catch (err) {
+
+      // If browser blocks autoplay with audio,
+      // start muted first
+      video.muted = true;
+      await video.play();
+
+      // Unmute after first interaction
+      document.addEventListener("click", () => {
+        video.muted = false;
+      }, { once:true });
+    }
+  }
+
+  startVideo();
+</script>
+
+
+
+        <div class="overlay">
+          <h3>Special Memories 🎥</h3>
+        </div>
+      </div>
+
+      <!-- Small Pictures -->
+      <div class="mini-grid">
+
+        <div class="memory-card mini">
+          <img src="pic2.jpg" alt="Memory 2">
+        </div>
+
+        <div class="memory-card mini">
+          <img src="pic3.jpg" alt="Memory 3">
+        </div>
+
+        <div class="memory-card mini">
+          <img src="pic9.jpg" alt="Memory 4">
+        </div>
+
+        <div class="memory-card mini">
+          <img src="pic10.jpg" alt="Memory 4">
+        </div>
+
+         <div class="memory-card mini">
+          <img src="pic4.jpg" alt="Memory 4">
+        </div>
+
+        
+         <div class="memory-card mini">
+          <img src="pic11.jpg" alt="Memory 4">
+        </div>
+
+        <div class="memory-card mini">
+          <img src="pic7.jpg" alt="Memory 5">
+        </div>
+
+        <div class="memory-card mini">
+          <img src="pic5.jpg" alt="Memory 5">
+        </div>
+
+      </div>
+
+      <!-- Bottom Wide Image -->
+      <div class="memory-card wide">
+        <img src="pic6.jpg" alt="Memory 6">
+
+        <div class="overlay">
+          <h3>365 Days With You ❤️</h3>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
